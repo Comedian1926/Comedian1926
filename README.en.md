@@ -1,0 +1,5 @@
+<p align="center"><a href="https://www.comedian.dev/"><picture><source media="(max-width: 620px)" srcset="assets/studio-en-mobile.webp"><img src="assets/studio-en.webp" width="100%" alt="Comedian · I build AI-native games and playful AI systems. Visit my studio."></picture></a></p>
+
+<p align="center"><a href="https://openkfc.com/"><picture><source media="(max-width: 620px)" srcset="assets/openkfc-en-mobile.webp"><img src="assets/openkfc-en.webp" width="50%" alt="Play OpenKFC · RSI · A Self-Evolving Open World"></picture></a><a href="https://openfmv.com/"><picture><source media="(max-width: 620px)" srcset="assets/openfmv-en-mobile.webp"><img src="assets/openfmv-en.webp" width="50%" alt="OpenFMV · Interactive film editor. Make a playable film with AI."></picture></a></p>
+
+<p align="center"><sub><a href="https://github.com/Comedian1926/OpenKFC">OpenKFC</a> &nbsp;·&nbsp; <a href="https://github.com/Comedian1926/OpenFMV">OpenFMV</a> &nbsp;·&nbsp; <a href="https://www.comedian.dev/lab-notes">Writing</a> &nbsp;·&nbsp; <a href="https://x.com/Comedian1926">X</a> &nbsp;·&nbsp; <a href="README.md">中文</a></sub></p>
